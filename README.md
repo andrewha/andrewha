@@ -28,19 +28,23 @@ I hold a Master's degree in Data Science and an Engineer's degree in Telecommuni
 ---
 
 #### 📂 Projects
-1. [Wheat Futures Monthly Price Forecasting](https://github.com/andrewha/wheat_price_forecast)  
+1. [A Framework for Detecting The Onset of Load Saturation in Capacity-Constrained Systems](https://github.com/andrewha/load_saturation_detection)  
+   **Description:** Time series saturation point detection.  
+   **Stack:** Python, NumPy, statsmodels.
+
+2. [Wheat Futures Monthly Price Forecasting](https://github.com/andrewha/wheat_price_forecast)  
    **Description:** Time series point and interval forecasting as applied to wheat futures monthly prices.  
    **Stack:** Python, SARIMAX.
 
-2. [Classical Machine Learning Algorithms Library](https://github.com/andrewha/ezml)  
+3. [Classical Machine Learning Algorithms Library](https://github.com/andrewha/ezml)  
    **Description:** Linear, logistic, and autoregression models.  
    **Stack:** C++, Boost, Armadillo.
 
-3. [Local Weighted (LOWESS) Regression Filter](https://github.com/andrewha/lowess_regression)  
+4. [Local Weighted (LOWESS) Regression Filter](https://github.com/andrewha/lowess_regression)  
    **Description:** One-dimensional [LOWESS](https://en.wikipedia.org/wiki/Local_regression) regression model.  
    **Stack:** C++, Python, pybind11.
 
-4. [Syslog Analysis](https://github.com/andrewha/syslog_analysis)  
+5. [Syslog Analysis](https://github.com/andrewha/syslog_analysis)  
    **Description:** Cluster analysis of syslog messages.  
    **Stack:** Python, Apache Spark, scikit-learn.
 
