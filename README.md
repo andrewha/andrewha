@@ -6,7 +6,7 @@ Hi, I'm Andrei (Andrew), a **Data Scientist** and **Machine Learning Engineer** 
 - 🖧 Networking: Implemented solutions for software defect classification and syslog clustering.
 - 💳 Consumer Banking: Built predictive models for loan default probability, improving risk management.
 - 💱 High-Frequency Trading (HFT): Briefly explored trading strategy development for financial markets.
-- 🌾 Agriculture: Built forecasting models for crops, farms, and sales.
+- 🌾 Agriculture: Building forecasting models for crops, farms, and sales.
 
 I hold a Master's degree in Data Science and an Engineer's degree in Telecommunications. Currently, I am
 - Focusing on 📈 **Time Series Analysis**.
