@@ -28,7 +28,7 @@ I hold a Master's degree in Data Science and an Engineer's degree in Telecommuni
 ---
 
 #### 📂 Projects
-1. [A Framework for Detecting The Onset of Load Saturation in Capacity-Constrained Systems](https://github.com/andrewha/load_saturation_detection)  
+1. [A Framework for Detecting the Onset of Load Saturation in Capacity-Constrained Systems](https://github.com/andrewha/load_saturation_detection)  
    **Description:** Time series saturation point detection.  
    **Stack:** Python, NumPy, statsmodels.
 
