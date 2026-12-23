@@ -28,23 +28,27 @@ I hold a Master's degree in Data Science and an Engineer's degree in Telecommuni
 ---
 
 #### 📂 Projects
-1. [A Framework for Detecting the Onset of Load Saturation in Capacity-Constrained Systems](https://github.com/andrewha/load_saturation_detection)  
+1. [Прототип (PoC) автономного ИИ-агента для оркестрации персонализированных CRM-кампаний в ювелирном ритейле](https://github.com/andrewha/crm-ai-orchestrator)  
+   **Description:** Проект объединяет классический ML (Uplift-моделирование на LightGBM), расчёт юнит-экономики с жёсткими защитными ограничениями (guardrails), детерминированное A/B-сплитование и статистическую оценку результатов в единый замкнутый цикл..  
+   **Stack:** Python, lightgbm, openai.
+   
+2. [A Framework for Detecting the Onset of Load Saturation in Capacity-Constrained Systems](https://github.com/andrewha/load_saturation_detection)  
    **Description:** Time series saturation point detection.  
    **Stack:** Python, NumPy, statsmodels.
 
-2. [Wheat Futures Monthly Price Forecasting](https://github.com/andrewha/wheat_price_forecast)  
+3. [Wheat Futures Monthly Price Forecasting](https://github.com/andrewha/wheat_price_forecast)  
    **Description:** Time series point and interval forecasting as applied to wheat futures monthly prices.  
    **Stack:** Python, SARIMAX.
 
-3. [Classical Machine Learning Algorithms Library](https://github.com/andrewha/ezml)  
+4. [Classical Machine Learning Algorithms Library](https://github.com/andrewha/ezml)  
    **Description:** Linear, logistic, and autoregression models.  
    **Stack:** C++, Boost, Armadillo.
 
-4. [Local Weighted (LOWESS) Regression Filter](https://github.com/andrewha/lowess_regression)  
+5. [Local Weighted (LOWESS) Regression Filter](https://github.com/andrewha/lowess_regression)  
    **Description:** One-dimensional [LOWESS](https://en.wikipedia.org/wiki/Local_regression) regression model.  
    **Stack:** C++, Python, pybind11.
 
-5. [Syslog Analysis](https://github.com/andrewha/syslog_analysis)  
+6. [Syslog Analysis](https://github.com/andrewha/syslog_analysis)  
    **Description:** Cluster analysis of syslog messages.  
    **Stack:** Python, Apache Spark, scikit-learn.
 
