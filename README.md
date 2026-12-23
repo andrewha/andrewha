@@ -8,7 +8,7 @@ Hi, I'm Andrei (Andrew), a **Data Scientist** and **Machine Learning Engineer** 
 - 💱 High-Frequency Trading (HFT): Briefly explored trading strategy development for financial markets.
 - 🌾 Agriculture: Building forecasting models for crops, farms, and sales.
 
-I hold a Master's degree in Data Science and an Engineer's degree in Telecommunications. Currently, I am
+I hold a Master's degree in Data Science (Applied Math) and an Engineer's degree in Telecommunications (Networks). Currently, I am
 - Focusing on 📈 **Time Series Analysis**.
 - Learning 🦀 **[Rust](https://rust-lang.org//)**.
 <!-- - 📖 Preparing for **[Official Scikit-learn Certification](https://papers.probabl.ai/official-scikit-learn-certification-launch)**. -->
