@@ -9,8 +9,9 @@ Hi, I'm Andrei (Andrew), a **Data Scientist** and **Machine Learning Engineer** 
 - 🌾 Agriculture: Building forecasting models for crops, farms, and sales.
 
 I hold a Master's degree in Data Science (Applied Math) and an Engineer's degree in Telecommunications (Networks). Currently, I am
-- Focusing on 📈 **Time Series Analysis**.
-- Learning 🦀 **[Rust](https://rust-lang.org//)**.
+- Learning about ✨ **[Spec-Driven Development](https://specdriven.ai/)**.
+<!-- - Focusing on 📈 **Time Series Analysis**. -->
+<!-- - Learning 🦀 **[Rust](https://rust-lang.org//)**. -->
 <!-- - 📖 Preparing for **[Official Scikit-learn Certification](https://papers.probabl.ai/official-scikit-learn-certification-launch)**. -->
 
 ---
