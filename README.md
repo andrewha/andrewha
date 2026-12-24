@@ -30,8 +30,8 @@ I hold a Master's degree in Data Science (Applied Math) and an Engineer's degree
 
 #### 📂 Projects
 1. [Прототип (PoC) автономного ИИ-агента для оркестрации персонализированных CRM-кампаний в ювелирном ритейле](https://github.com/andrewha/crm-ai-orchestrator)  
-   **Description:** Проект объединяет классический ML (Uplift-моделирование на LightGBM), расчёт юнит-экономики с жёсткими защитными ограничениями (guardrails), детерминированное A/B-сплитование и статистическую оценку результатов в единый замкнутый цикл..  
-   **Stack:** Python, lightgbm, openai.
+   **Описание:** Проект объединяет классический ML (Uplift-моделирование на LightGBM), расчёт юнит-экономики с жёсткими защитными ограничениями (guardrails), детерминированное A/B-сплитование и статистическую оценку результатов в единый замкнутый цикл..  
+   **Стек:** Python, lightgbm, openai.
    
 2. [A Framework for Detecting the Onset of Load Saturation in Capacity-Constrained Systems](https://github.com/andrewha/load_saturation_detection)  
    **Description:** Time series saturation point detection.  
